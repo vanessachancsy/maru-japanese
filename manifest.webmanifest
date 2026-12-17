@@ -1,0 +1,1 @@
+{"name": "まる日本語 · 我的日文練習", "short_name": "まる日本語", "start_url": "./", "display": "standalone", "background_color": "#f7faf8", "theme_color": "#f7faf8", "icons": [{"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}], "scope": "./"}
